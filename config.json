@@ -1,0 +1,8 @@
+{
+  "input": "C:\\Users\\emendoza\\Desktop\\2026-03-24",
+  "output": "C:\\Users\\emendoza\\Desktop\\2026-03-24-optimized",
+  "quality": 85,
+  "dryRun": false,
+  "skipExisting": false,
+  "verbose": true
+}
